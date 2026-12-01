@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How to Convert VCF Contacts to CSV (and Back) for Google or Outlook"
-date: 2026-12-01 10:00:00 +0530
+date: 2026-12-01 09:00:00 +0530
 author: Alok Singh
 description: "Turn a phone's .vcf contacts export into a CSV for Google Contacts, Outlook or a spreadsheet, or convert a spreadsheet back into a vCard file to import into a phone."
 canonical_url: "https://bestlatestapps.com/blog/how-to-convert-vcf-contacts-to-csv-and-back-for-google/"

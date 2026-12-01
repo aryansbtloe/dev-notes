@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How to Make a Scanned PDF Searchable With OCR, Right in Your Browser"
-date: 2026-12-01 10:00:00 +0530
+date: 2026-12-01 09:00:00 +0530
 author: Alok Singh
 description: "Make a scanned PDF searchable and copyable with OCR that runs in your browser, in English, Hindi or both, without changing how the pages look."
 canonical_url: "https://bestlatestapps.com/blog/how-to-make-a-scanned-pdf-searchable-with-ocr-right/"

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How to Compress an Image to a Smaller File Size (Even to 50 KB or 20 KB)"
-date: 2026-12-01 10:00:00 +0530
+date: 2026-12-01 09:00:00 +0530
 author: Alok Singh
 description: "Compress photos and signatures to an exact size like 20 KB or 50 KB for exam and job forms, batch-compress up to 200 images, and never end up with a bigger file."
 canonical_url: "https://bestlatestapps.com/blog/how-to-compress-an-image-to-a-smaller-file-size-even-to-50-kb/"
